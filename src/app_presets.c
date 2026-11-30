@@ -237,7 +237,10 @@ bool restore_preset(void)
   if (nvs_read_data(CONFIG_APP_NVS_PRESETS_STATE_KEY, &saved_state, sizeof(saved_state)) != ESP_OK)
   {
     memset(&saved_state, 0, sizeof(saved_state));
-    return false;
+    start_auto();
+    bool played = play_preset(true);
+    remember_user_choice(true);
+    return played;
   }
 
   saved_state.name[PRESETS_NAME_MAX_LENGTH - 1] = '\0';

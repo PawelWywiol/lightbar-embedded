@@ -29,7 +29,7 @@ Boards with a user button (`APP_BUTTON_GPIO`, set only on the C3 Super Mini: BOO
 - Click: next preset, leaves auto cycling.
 - Hold 3 s: next preset, starts auto cycling.
 - A scheme sent from Lightbar Web leaves auto cycling. Brightness, speed and hue stay across all changes.
-- The last preset and auto cycling survive a reboot; a scheme saved from Lightbar Web replaces them.
+- The last preset and auto cycling survive a reboot; a scheme saved from Lightbar Web replaces them. Without any saved choice, the board starts in auto cycling.
 
 BOOT is a strapping pin: pressed during power-up or reset, the board enters download mode instead of the firmware.
 
